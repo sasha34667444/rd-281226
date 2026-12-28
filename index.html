@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Hollow: Pre-classic (rd-281226)</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- HUD -->
+  <div id="hud" class="hud hidden">
+    <div class="hud-badge">
+      <span class="title">Hollow: Pre-classic</span>
+      <span class="build">rd-281226</span>
+    </div>
+    <div id="statusText" class="hud-status">Поверхность</div>
+  </div>
+
+  <!-- Экран загрузки -->
+  <div id="loadingScreen" class="loading-screen">
+    <div class="loading-card">
+      <div class="loading-logo">Hollow: Pre-classic</div>
+      <div class="loading-sub">rd-281226</div>
+      <div id="loadingText" class="loading-text">Генерация мира… 0%</div>
+      <div class="progress-track">
+        <div id="progressBar" class="progress-fill"></div>
+      </div>
+      <div id="loadingStage" class="loading-stage">Подготовка чанков…</div>
+    </div>
+  </div>
+
+  <!-- Мобильный джойстик -->
+  <div id="touchControls" class="touch-controls hidden">
+    <div id="joystickBase" class="joystick-base">
+      <div id="joystickKnob" class="joystick-knob"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
